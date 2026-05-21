@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "organisationseinheiten",
+      "app_id": "6a0f4507f59ba0dfb49298d1",
+      "path": "/rest/apps/6a0f4507f59ba0dfb49298d1/records",
+      "allowed_fields": [
+        "name",
+        "kuerzel",
+        "einheitstyp",
+        "verantwortlicher_vorname",
+        "verantwortlicher_nachname",
+        "beschreibung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Organisationseinheiten — Formular"
+    },
+    {
+      "entity": "mitarbeiter",
+      "app_id": "6a0f450c3c05259890c908c5",
+      "path": "/rest/apps/6a0f450c3c05259890c908c5/records",
+      "allowed_fields": [
+        "nachname",
+        "email",
+        "telefon",
+        "position",
+        "eintrittsdatum",
+        "vorname"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Mitarbeiter — Formular"
+    },
+    {
+      "entity": "kennzahlen_katalog",
+      "app_id": "6a0f450d52ee46a9b2fa58c1",
+      "path": "/rest/apps/6a0f450d52ee46a9b2fa58c1/records",
+      "allowed_fields": [
+        "bezeichnung",
+        "kategorie",
+        "einheit",
+        "zielwert",
+        "messfrequenz",
+        "kpi_beschreibung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kennzahlen-Katalog — Formular"
+    },
+    {
+      "entity": "kpi_erfassung",
+      "app_id": "6a0f450dcbf9622a5ec5a7be",
+      "path": "/rest/apps/6a0f450dcbf9622a5ec5a7be/records",
+      "allowed_fields": [
+        "periode",
+        "istwert",
+        "vorjahreswert",
+        "datenquelle",
+        "kommentar"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "KPI-Erfassung — Formular"
+    },
+    {
+      "entity": "berichte_&_analysen",
+      "app_id": "6a0f450ebfd6f496a83ec898",
+      "path": "/rest/apps/6a0f450ebfd6f496a83ec898/records",
+      "allowed_fields": [
+        "titel",
+        "berichtszeitraum_von",
+        "berichtszeitraum_bis",
+        "kennzahlen",
+        "zusammenfassung",
+        "erstellt_von_vorname",
+        "erstellt_von_nachname"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Berichte & Analysen — Formular"
+    }
+  ]
+}

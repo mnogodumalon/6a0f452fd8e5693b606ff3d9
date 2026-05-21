@@ -1,0 +1,34 @@
+{
+  "entities": {
+    "Organisationseinheiten": {
+      "placeholders_set": 6,
+      "defaults_keys": ["einheitstyp"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten-Entity. Keine numerischen Felder, keine Datumspäare mit Berechnungen, keine applookup mit Preisen. Defaults nur für Lookup (einheitstyp=sonstige als Fallback)."
+    },
+    "Mitarbeiter": {
+      "placeholders_set": 7,
+      "defaults_keys": ["eintrittsdatum"],
+      "computed_keys": [],
+      "reason": "Mitarbeiter-Stammdaten. Kein computed nötig — eintrittsdatum wird beim Anlegen zu heute gesetzt, keine Berechnungen über andere Felder möglich."
+    },
+    "Kennzahlen-Katalog": {
+      "placeholders_set": 6,
+      "defaults_keys": ["messfrequenz"],
+      "computed_keys": [],
+      "reason": "KPI-Katalog, reine Definitionen. Der zielwert ist ein Sollwert, nicht berechenbar. Messfrequenz defaultet auf monatlich."
+    },
+    "KPI-Erfassung": {
+      "placeholders_set": 7,
+      "defaults_keys": ["periode", "datenquelle"],
+      "computed_keys": [],
+      "reason": "Erfassung von Messwerten. istwert und vorjahreswert sind Eingabe-Werte, nicht berechenbar. periode=today, datenquelle=manuell als Fallback."
+    },
+    "Berichte & Analysen": {
+      "placeholders_set": 8,
+      "defaults_keys": ["berichtszeitraum_von", "berichtszeitraum_bis"],
+      "computed_keys": [],
+      "reason": "Report-Erfassung mit Zeitraum und Kennzahlenreferenzen. Datumspaar vorhanden, aber keine Preis-/Kostenberechnung. von=today, bis=today+30d."
+    }
+  }
+}

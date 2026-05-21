@@ -1,0 +1,10 @@
+- Organisationseinheiten (organisationseinheiten): name[string/text], kuerzel[string/text], einheitstyp[lookup/select], verantwortlicher_vorname[string/text], verantwortlicher_nachname[string/text], beschreibung[string/textarea]
+- Mitarbeiter (mitarbeiter): nachname[string/text], email[string/email], telefon[string/tel], position[string/text], eintrittsdatum[date/date], vorname[string/text], organisationseinheit[applookup/select]
+  → organisationseinheit links to app_id 6a0f4507f59ba0dfb49298d1
+- Kennzahlen-Katalog (kennzahlen_katalog): bezeichnung[string/text], kategorie[lookup/select], einheit[string/text], zielwert[number], messfrequenz[lookup/select], kpi_beschreibung[string/textarea]
+- KPI-Erfassung (kpi_erfassung): kennzahl[applookup/select], organisationseinheit[applookup/select], periode[date/date], istwert[number], vorjahreswert[number], datenquelle[lookup/select], kommentar[string/textarea], beleg[file]
+  → kennzahl links to app_id 6a0f450d52ee46a9b2fa58c1
+  → organisationseinheit links to app_id 6a0f4507f59ba0dfb49298d1
+- Berichte & Analysen (berichte_&_analysen): titel[string/text], berichtszeitraum_von[date/date], berichtszeitraum_bis[date/date], organisationseinheit[applookup/select], kennzahlen[multipleapplookup/select], zusammenfassung[string/textarea], erstellt_von_vorname[string/text], erstellt_von_nachname[string/text], berichtsdokument[file]
+  → organisationseinheit links to app_id 6a0f4507f59ba0dfb49298d1
+  → kennzahlen links to app_id 6a0f450d52ee46a9b2fa58c1

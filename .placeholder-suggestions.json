@@ -1,0 +1,46 @@
+{
+  "OrganisationseinheitenDialog.tsx": {
+    "name": "z. B. Vertrieb Nord",
+    "kuerzel": "z. B. VN",
+    "einheitstyp": "Wähle einen Typ",
+    "verantwortlicher_vorname": "z. B. Anna",
+    "verantwortlicher_nachname": "z. B. Schmidt",
+    "beschreibung": "Aufgaben, Ziele, Besonderheiten..."
+  },
+  "MitarbeiterDialog.tsx": {
+    "nachname": "z. B. Müller",
+    "vorname": "z. B. Hans",
+    "email": "z. B. hans.mueller@example.com",
+    "telefon": "z. B. +49 30 123456",
+    "position": "z. B. Senior Developer",
+    "eintrittsdatum": "Wann tritt die Person ein?",
+    "organisationseinheit": "Welche Abteilung?"
+  },
+  "KennzahlenKatalogDialog.tsx": {
+    "bezeichnung": "z. B. Umsatzziel Q1",
+    "kategorie": "Wähle eine Kategorie",
+    "einheit": "z. B. EUR, %, Tage",
+    "zielwert": "z. B. 100000",
+    "messfrequenz": "Wie oft messen?",
+    "kpi_beschreibung": "Was misst diese Kennzahl? Wie wird sie berechnet?..."
+  },
+  "KpiErfassungDialog.tsx": {
+    "kennzahl": "Welche KPI erfassen?",
+    "organisationseinheit": "Für welche Einheit?",
+    "periode": "Erfassungsdatum wählen",
+    "istwert": "z. B. 95000",
+    "vorjahreswert": "z. B. 88000 (optional)",
+    "datenquelle": "Woher stammen die Daten?",
+    "kommentar": "Abweichungen, Besonderheiten, Erklärungen..."
+  },
+  "BerichteAnalysenDialog.tsx": {
+    "titel": "z. B. Geschäftsbericht Q1 2026",
+    "berichtszeitraum_von": "Berichtsstart wählen",
+    "berichtszeitraum_bis": "Berichtsende wählen",
+    "organisationseinheit": "Für welche Einheit?",
+    "kennzahlen": "Welche Kennzahlen einbeziehen?",
+    "zusammenfassung": "Erkenntnisse, Trends, Empfehlungen, Maßnahmen...",
+    "erstellt_von_vorname": "z. B. Anna",
+    "erstellt_von_nachname": "z. B. Schmidt"
+  }
+}
