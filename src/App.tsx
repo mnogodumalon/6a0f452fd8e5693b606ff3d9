@@ -6,7 +6,6 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorBusProvider } from '@/components/ErrorBus';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import OrganisationseinheitenPage from '@/pages/OrganisationseinheitenPage';
 import MitarbeiterPage from '@/pages/MitarbeiterPage';
@@ -21,6 +20,8 @@ import PublicFormBerichteAnalysen from '@/pages/public/PublicForm_BerichteAnalys
 // <public:imports>
 // </public:imports>
 // <custom:imports>
+const KpiErfassungsrundePage = lazy(() => import('@/pages/intents/KpiErfassungsrundePage'));
+const BerichtsErstellungPage = lazy(() => import('@/pages/intents/BerichtsErstellungPage'));
 // </custom:imports>
 
 export default function App() {
@@ -38,7 +39,7 @@ export default function App() {
               {/* <public:routes> */}
               {/* </public:routes> */}
               <Route element={<Layout />}>
-                <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+                <Route index element={<DashboardOverview />} />
                 <Route path="organisationseinheiten" element={<OrganisationseinheitenPage />} />
                 <Route path="mitarbeiter" element={<MitarbeiterPage />} />
                 <Route path="kennzahlen-katalog" element={<KennzahlenKatalogPage />} />
@@ -46,6 +47,8 @@ export default function App() {
                 <Route path="berichte-&-analysen" element={<BerichteAnalysenPage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/kpi-erfassungsrunde" element={<Suspense fallback={null}><KpiErfassungsrundePage /></Suspense>} />
+                <Route path="intents/berichts-erstellung" element={<Suspense fallback={null}><BerichtsErstellungPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>

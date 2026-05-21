@@ -18,8 +18,9 @@ import {
   IconAlertCircle, IconTool, IconRefresh, IconCheck,
   IconPlus, IconPencil, IconTrash, IconChartBar, IconBuilding,
   IconFileText, IconTrendingUp, IconTrendingDown, IconMinus,
-  IconTarget, IconDatabase, IconUsers, IconReportAnalytics,
+  IconTarget, IconDatabase, IconReportAnalytics,
   IconChevronDown, IconChevronUp, IconFilter,
+  IconClipboardList, IconChevronRight,
 } from '@tabler/icons-react';
 import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell,
@@ -106,6 +107,26 @@ export default function DashboardOverview() {
 
   return (
     <div className="space-y-6">
+      {/* Workflow Navigation */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <a href="#/intents/kpi-erfassungsrunde" className="bg-card border border-border rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow flex items-center gap-3 border-l-4 border-l-primary">
+          <IconChartBar size={20} className="text-primary shrink-0" />
+          <div className="flex-1 min-w-0">
+            <div className="font-semibold text-sm">KPI-Erfassungsrunde</div>
+            <div className="text-xs text-muted-foreground truncate">Alle Kennzahlen einer Einheit für eine Periode erfassen</div>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0" />
+        </a>
+        <a href="#/intents/berichts-erstellung" className="bg-card border border-border rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow flex items-center gap-3 border-l-4 border-l-primary">
+          <IconClipboardList size={20} className="text-primary shrink-0" />
+          <div className="flex-1 min-w-0">
+            <div className="font-semibold text-sm">Bericht erstellen</div>
+            <div className="text-xs text-muted-foreground truncate">KPIs auswählen und Analyse-Bericht generieren</div>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0" />
+        </a>
+      </div>
+
       {/* KPI Stat Cards */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         <StatCard
